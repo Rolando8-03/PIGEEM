@@ -24,4 +24,6 @@ python -m pigeem reporte 2026-12-01 2026-12-31
 
 En una base nueva, el primer comando devuelve `Pedido #1`. El segundo guarda el estado `entregado` y el tercero escribe dos gráficos en `output/`. La base `pigeem.db` se crea en la carpeta local. La tienda y el registro de horas usan los datos de demostración de sus módulos.
 
+En el menú de horas, registrá una jornada y luego emití la factura del proyecto. Las jornadas facturadas se conservan en `pigeem_horas.json` y quedan fuera de la próxima liquidación. Podés usar `PIGEEM_HORAS_FILE` para elegir otra ruta.
+
 El correo se activa con `PIGEEM_SMTP_USER` y `PIGEEM_SMTP_PASSWORD`. Para activar WhatsApp configura `WHATSAPP_TOKEN` y `WHATSAPP_NUMBER` en el entorno y usa un destinatario de prueba válido. La aplicación arranca con ambas integraciones desactivadas por defecto.
