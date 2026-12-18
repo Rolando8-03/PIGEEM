@@ -6,3 +6,4 @@ __pycache__/
 *.xlsx
 logs/
 output/
+pigeem_horas.json
