@@ -2,9 +2,12 @@ import argparse
 from datetime import date
 import json
 from pathlib import Path
+import sys
 
 
 def main():
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(errors="replace")
     parser = argparse.ArgumentParser(description="PIGEEM · proyectos, tienda y pedidos")
     sub = parser.add_subparsers(dest="operation", required=True)
     sub.add_parser("tienda")
