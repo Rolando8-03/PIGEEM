@@ -1,0 +1,6 @@
+{
+  "cliente": "cliente-demo",
+  "fecha": "2026-12-18",
+  "total": 30,
+  "detalle": [{"producto": "Camisa", "cantidad": 2, "precio_unitario": 15}]
+}
